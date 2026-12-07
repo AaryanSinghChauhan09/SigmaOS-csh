@@ -76,7 +76,11 @@ impl CShell {
         let args = parts[1..].iter().map(|s| s.to_string()).collect();
         let redirects = Vec::new();
 
-        Ok(Command { name, args, redirects })
+        Ok(Command {
+            name,
+            args,
+            redirects,
+        })
     }
 
     pub fn execute(&self, cmd: &Command) -> Result<String, ShellError> {
@@ -85,15 +89,11 @@ impl CShell {
                 let output = cmd.args.join(" ");
                 Ok(output)
             }
-            "pwd" => {
-                Ok(std::env::current_dir().map(|p| p.display().to_string()).unwrap_or_else(|_| "/".into()))
-            }
-            "ls" => {
-                Ok("file1\nfile2\nfile3".to_string())
-            }
-            "help" => {
-                Ok("Available commands: echo, pwd, ls, help".to_string())
-            }
+            "pwd" => Ok(std::env::current_dir()
+                .map(|p| p.display().to_string())
+                .unwrap_or_else(|_| "/".into())),
+            "ls" => Ok("file1\nfile2\nfile3".to_string()),
+            "help" => Ok("Available commands: echo, pwd, ls, help".to_string()),
             _ => Err(ShellError::UnknownCommand(cmd.name.clone())),
         }
     }

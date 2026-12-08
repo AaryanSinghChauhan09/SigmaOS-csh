@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-csh — C shell command interpreter CLI.
 //!
 //! Usage:

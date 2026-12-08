@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! C shell (csh) command interpreter for SigmaOS.
 //!
 //! Basic shell command parser, history, and execution model. Dependency-free.

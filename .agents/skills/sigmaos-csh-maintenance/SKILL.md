@@ -1,6 +1,6 @@
 ---
 name: sigmaos-csh-maintenance
-description: Maintain SigmaOS-csh (system): C shell command interpreter with parsing, history, and basic command execution
+description: "Maintain SigmaOS-csh (system): C shell command interpreter with parsing, history, and basic command execution"
 ---
 
 # SigmaOS-csh Maintenance & Parity Skill

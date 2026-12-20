@@ -1,6 +1,6 @@
 # SigmaOS-csh
 
-GitHub description is a placeholder; component scope remains unclassified.
+C shell command interpreter with parsing, history, and basic command execution.
 
 - **Category:** Messaging
 - **Engine:** messaging

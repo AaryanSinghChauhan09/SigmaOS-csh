@@ -2,7 +2,7 @@
 name = "sigmaos-csh"
 version = "0.1.0"
 edition = "2021"
-description = "C shell command interpreter for SigmaOS"
+description = "C shell command interpreter with parsing, history, and basic command execution"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-csh"
 

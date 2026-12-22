@@ -4,7 +4,7 @@ C shell command interpreter with parsing, history, and basic command execution
 
 ## Component contract
 
-- **Provides:** shell-interpreter, command-parser, shell-history
+- **Provides:** `shell-interpreter`, `command-parser`, `shell-history`
 - **Maturity:** Implemented
 - **Language:** rust
 
